@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "cookie-banner-killer@local": {
+      "updates": [
+        {
+          "version": "3.4.0",
+          "update_link": "https://github.com/Nicogr2011-dev/MIGA-releases/releases/download/v3.4.0/miga-3.4.0-firefox.xpi",
+          "update_hash": "sha256:3a8c02af39e6439ccbee89f2c945ed93fc9640b311556b4472d10b04e7908797",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "121.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
