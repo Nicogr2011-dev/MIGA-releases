@@ -21,6 +21,16 @@
               "strict_min_version": "121.0"
             }
           }
+        },
+        {
+          "version": "3.5.0",
+          "update_link": "https://github.com/Nicogr2011-dev/MIGA-releases/releases/download/v3.5.0/miga-3.5.0-firefox.xpi",
+          "update_hash": "sha256:b2308203b7a1becf59877cc7402cfd42875db6559da7b530b713200ce84ab3bf",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "121.0"
+            }
+          }
         }
       ]
     }

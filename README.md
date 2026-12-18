@@ -5,7 +5,7 @@ muros de «regístrate» y de «desactiva tu bloqueador», notificaciones, víde
 rastreo en los enlaces, cuentas atrás, y mucho más. Incluye YouTube sin distracciones, copiar y pegar
 libre, modo lectura y comparador de precios de Amazon.
 
-**Última versión: 3.4.1** · [Todas las versiones](https://github.com/Nicogr2011-dev/MIGA-releases/releases)
+**Última versión:** Firefox 3.5.0 · Chrome 1.0 · [Todas las versiones](https://github.com/Nicogr2011-dev/MIGA-releases/releases)
 
 ## Descargar
 
@@ -27,6 +27,8 @@ libre, modo lectura y comparador de precios de Amazon.
 y pulsa «Cargar descomprimida». Así no se actualiza sola: repite el paso con cada versión nueva.
 
 ## Actualizaciones
+
+Firefox recibe todas las versiones. Chrome/Chromium recibe solo las grandes.
 
 Firefox y Chrome/Chromium comprueban cada pocas horas si hay versión nueva (`updates.json` y
 `updates.xml` de este repositorio) y la instalan solas. Para comprobarlo al momento:
