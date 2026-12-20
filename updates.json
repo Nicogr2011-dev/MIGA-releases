@@ -41,6 +41,16 @@
               "strict_min_version": "121.0"
             }
           }
+        },
+        {
+          "version": "3.6.0",
+          "update_link": "https://github.com/Nicogr2011-dev/MIGA-releases/releases/download/v3.6.0/miga-3.6.0-firefox.xpi",
+          "update_hash": "sha256:a80e7d0e03b1a325e14be7541fb4b23cc290955ac51af9b48293713c5e95e527",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "121.0"
+            }
+          }
         }
       ]
     }

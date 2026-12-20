@@ -1,36 +1,58 @@
-# Make Internet Great Again (MIGA)
+<p align="center">
+  <img src="logo.png" width="112" height="112" alt="">
+</p>
 
-Extensión para Firefox y Chrome/Chromium que quita las molestias de internet: avisos de cookies,
-muros de «regístrate» y de «desactiva tu bloqueador», notificaciones, vídeos que se reproducen solos,
-rastreo en los enlaces, cuentas atrás, y mucho más. Incluye YouTube sin distracciones, copiar y pegar
-libre, modo lectura y comparador de precios de Amazon.
+<h1 align="center">MIGA</h1>
+<p align="center"><b>Make Internet Great Again</b><br>
+Quita las molestias de internet en Firefox y Chrome.</p>
 
-**Última versión:** Firefox 3.5.1 · Chrome 3.5.1 · [Todas las versiones](https://github.com/Nicogr2011-dev/MIGA-releases/releases)
+<p align="center">
+  <a href="https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-firefox.xpi"><img alt="Firefox 3.6.0" src="https://img.shields.io/badge/Firefox-3.6.0-7c6cff?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
+  <a href="https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-chrome.crx"><img alt="Chrome 3.6.0" src="https://img.shields.io/badge/Chrome-3.6.0-b44dff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
 
-## Descargar
+<p align="center"><a href="https://github.com/Nicogr2011-dev/MIGA-releases/releases">Todas las versiones</a></p>
+
+---
+
+### Qué hace
+
+- **Sin molestias:** avisos de cookies, muros de «regístrate» y de «desactiva tu bloqueador», «¿Permitir notificaciones?», «¿Seguro que quieres salir?» y vídeos que se reproducen solos.
+- **Sin rastreo:** enlaces limpios y un botón para que una web te olvide.
+- **Más control:** copiar y pegar libre, modo lectura, atajos para cualquier vídeo, ver la contraseña y YouTube sin distracciones.
+- **Zona gris:** cuentas atrás rápidas, muros de pago blandos, pestañas emergentes bloqueadas y datos falsos para formularios.
+- **Compras:** historial de precios de Amazon.
+
+### Descargar
 
 | Navegador | Descarga | Se actualiza sola |
-|---|---|---|
-| Firefox | [miga-firefox.xpi](https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-firefox.xpi) | Sí |
-| Chrome / Chromium / Brave… (Linux) | [miga-chrome.crx](https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-chrome.crx) | Sí |
-| Chrome (cualquier sistema, sin actualizaciones) | [miga-chrome.zip](https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-chrome.zip) | No |
+|---|---|:---:|
+| **Firefox** | [miga-firefox.xpi](https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-firefox.xpi) | ✅ |
+| **Chrome / Chromium / Brave** en Linux | [miga-chrome.crx](https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-chrome.crx) | ✅ |
+| **Chrome / Edge / Brave** en Windows o Mac | [miga-chrome.zip](https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-chrome.zip) | Avisa |
 
-## Instalar
+### Instalar
 
-**Firefox:** abre el enlace de `miga-firefox.xpi` y pulsa «Añadir». Está firmada por Mozilla.
+<details open>
+<summary><b>Firefox</b></summary>
 
-**Chrome / Chromium en Linux:** descarga `miga-chrome.crx`, abre `chrome://extensions`, activa el
-«Modo de desarrollador» (arriba a la derecha) y arrastra el archivo a la página.
+Abre el enlace de `miga-firefox.xpi` y pulsa «Añadir». Está firmada por Mozilla.
+</details>
 
-**Chrome en Windows o Mac:** Google no deja instalar extensiones de fuera de su tienda con el
-`.crx`. Descomprime `miga-chrome.zip`, abre `chrome://extensions`, activa el «Modo de desarrollador»
-y pulsa «Cargar descomprimida». Así no se actualiza sola: repite el paso con cada versión nueva.
+<details>
+<summary><b>Chrome / Chromium en Linux</b></summary>
 
-## Actualizaciones
+Descarga `miga-chrome.crx`, abre `chrome://extensions`, activa el «Modo de desarrollador» (arriba a la derecha) y arrastra el archivo a la página.
+</details>
 
-Firefox recibe todas las versiones. Chrome/Chromium recibe solo las grandes.
+<details>
+<summary><b>Chrome, Edge o Brave en Windows o Mac</b></summary>
 
-Firefox y Chrome/Chromium comprueban cada pocas horas si hay versión nueva (`updates.json` y
-`updates.xml` de este repositorio) y la instalan solas. Para comprobarlo al momento:
-- Firefox: `about:addons` → rueda dentada → «Buscar actualizaciones».
-- Chrome/Chromium: `chrome://extensions` → «Modo de desarrollador» → «Actualizar».
+Google no deja instalar extensiones de fuera de su tienda con el `.crx`. Descomprime `miga-chrome.zip` en una carpeta que no vayas a borrar, abre `chrome://extensions` (o `edge://extensions`), activa el «Modo de desarrollador» y pulsa «Cargar descomprimida». No se actualiza sola, pero el icono de MIGA te avisa cuando hay una versión nueva.
+</details>
+
+### Actualizaciones
+
+Firefox recibe todas las versiones; Chrome/Chromium, solo las grandes. Los navegadores comprueban cada pocas horas si hay versión nueva (`updates.json` y `updates.xml` de este repositorio). Para comprobarlo al momento:
+- **Firefox:** `about:addons` → rueda dentada → «Buscar actualizaciones».
+- **Chrome/Chromium:** `chrome://extensions` → «Modo de desarrollador» → «Actualizar».
