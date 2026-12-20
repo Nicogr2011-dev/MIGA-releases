@@ -7,7 +7,7 @@
 Quita las molestias de internet en Firefox y Chrome.</p>
 
 <p align="center">
-  <a href="https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-firefox.xpi"><img alt="Firefox 3.6.0" src="https://img.shields.io/badge/Firefox-3.6.0-7c6cff?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
+  <a href="https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-firefox.xpi"><img alt="Firefox 3.6.1" src="https://img.shields.io/badge/Firefox-3.6.1-7c6cff?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
   <a href="https://github.com/Nicogr2011-dev/MIGA-releases/releases/latest/download/miga-chrome.crx"><img alt="Chrome 3.6.0" src="https://img.shields.io/badge/Chrome-3.6.0-b44dff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
